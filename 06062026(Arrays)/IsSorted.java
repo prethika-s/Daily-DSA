@@ -1,4 +1,5 @@
 import java.util.*;
+package 06062026(Arrays);
 class IsSorted{
     public boolean isSortedBrute(int[] arr) {
         // code here
